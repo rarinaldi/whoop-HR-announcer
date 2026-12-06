@@ -29,18 +29,18 @@ struct AnnouncementEvent: Equatable {
     var spokenText: String {
         switch reason {
         case .returnedToRange:
-            return "Heart rate \(bpm), back in range"
+            return "Battito \(bpm), di nuovo in fascia"
         case .initial, .rangeChanged:
             switch state {
-            case .belowRange: return "Heart rate \(bpm), below range"
-            case .inRange: return "Heart rate \(bpm), in range"
-            case .aboveRange: return "Heart rate \(bpm), above range"
+            case .belowRange: return "Battito \(bpm), sotto la fascia"
+            case .inRange: return "Battito \(bpm), in fascia"
+            case .aboveRange: return "Battito \(bpm), sopra la fascia"
             }
         case .periodic:
             switch state {
-            case .belowRange: return "Heart rate \(bpm), below range"
-            case .inRange: return "Heart rate \(bpm)"
-            case .aboveRange: return "Heart rate \(bpm), above range"
+            case .belowRange: return "Battito \(bpm), sotto la fascia"
+            case .inRange: return "Battito \(bpm)"
+            case .aboveRange: return "Battito \(bpm), sopra la fascia"
             }
         }
     }

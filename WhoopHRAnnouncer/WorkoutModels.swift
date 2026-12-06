@@ -38,7 +38,7 @@ struct WorkoutPhase: Identifiable, Codable, Equatable {
     }
 
     var targetText: String {
-        "\(name.trimmingCharacters(in: .whitespacesAndNewlines)). Target \(minimumBPM) to \(maximumBPM)."
+        "\(name.trimmingCharacters(in: .whitespacesAndNewlines)). Obiettivo da \(minimumBPM) a \(maximumBPM)."
     }
 }
 
@@ -256,7 +256,7 @@ struct ScheduledWorkoutPhase: Identifiable, Codable, Equatable {
     }
 
     var targetText: String {
-        "\(name). Target \(minimumBPM) to \(maximumBPM)."
+        "\(name). Obiettivo da \(minimumBPM) a \(maximumBPM)."
     }
 }
 

@@ -184,7 +184,7 @@ struct WorkoutRunnerTests {
             bpm: 150,
             at: 0,
             configuration: configuration,
-            phaseAnnouncement: "Fast. Target 160 to 180."
+            phaseAnnouncement: "Veloce. Obiettivo da 160 a 180."
         )
         let paused = coordinator.ingest(
             bpm: 150,
@@ -194,7 +194,7 @@ struct WorkoutRunnerTests {
         )
 
         #expect(combined.spokenText
-            == "Fast. Target 160 to 180. Heart rate 150, above range.")
+            == "Veloce. Obiettivo da 160 a 180. Battito 150, sopra la fascia.")
         #expect(paused.spokenText == nil)
         #expect(paused.zone == .aboveRange)
     }
@@ -218,7 +218,7 @@ struct WorkoutRunnerTests {
             bpm: 120,
             at: 5,
             configuration: configuration
-        ).spokenText == "Heart rate 120, in range")
+        ).spokenText == "Battito 120, in fascia")
     }
 
     private var twoPhasePlan: WorkoutPlan {

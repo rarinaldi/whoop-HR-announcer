@@ -86,7 +86,7 @@ final class AppModel: ObservableObject {
         if restoredCompletion {
             DispatchQueue.main.async { [weak self] in
                 self?.speech.speak(
-                    "Workout complete",
+                    "Allenamento completato",
                     audioMode: self?.settings.audioMode ?? .duck
                 )
             }
@@ -373,7 +373,7 @@ final class AppModel: ObservableObject {
         currentZone = nil
         lastUpdated = nil
         workoutRevision += 1
-        speech.speak("Workout complete", audioMode: settings.audioMode)
+        speech.speak("Allenamento completato", audioMode: settings.audioMode)
     }
 
     private var currentConfiguration: AnnouncementConfiguration? {
