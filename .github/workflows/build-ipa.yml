@@ -32,6 +32,8 @@ jobs:
 
       - name: Package IPA
         run: |
+          ls "build/Release-iphoneos/HR Announcer.app" | grep -i appicon
+          plutil -p "build/Release-iphoneos/HR Announcer.app/Info.plist" | grep -A6 CFBundleIcons
           mkdir -p Payload
           cp -R "build/Release-iphoneos/HR Announcer.app" Payload/
           zip -qry WhoopHRAnnouncer.ipa Payload
